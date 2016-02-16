@@ -1,4 +1,4 @@
-**Welcome to the BOUN_SWE_573 wiki!**
+Welcome to the BOUN_SWE_573 wiki!
 
 ### Contents:
 * [Linked Data](https://github.com/skynyrd/BOUN_SWE_573/wiki/Linked-Data)
