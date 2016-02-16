@@ -18,4 +18,4 @@ A **web annotation** is an online annotation associated with a web resource, typ
 * [Yellow Pen](https://chrome.google.com/webstore/detail/yellow-highlighter-pen-fo/lnmengjdnfjbochkdkcjbbpildacancp?hl=en)
 
 ## Reference
-[Wikipedia Web Annotation Page](https://en.wikipedia.org/wiki/Web_annotation)
+This wiki page is created to practice Markdown syntax. Here is the original page: [Wikipedia Web Annotation Page](https://en.wikipedia.org/wiki/Web_annotation)
