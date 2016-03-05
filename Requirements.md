@@ -1,3 +1,5 @@
+# BOUN Food Coop Requirement Document
+
 ## Product Requirements
 1. Products should have following fields(attributes):
    1. Weight, Size or Quantity
@@ -26,6 +28,18 @@
 6. Members should have profile pages presents themselves.
    1. A Member profile has members-only or private visibility options.
 7. Members should see the works announced by Food Co-Op administrators.
+8. Member customers should be able to get discount from the system.
+9. Members should become active after they pay the fee.
+10. Members can become a volunteer worker
+   1. Members can become a volunteer worker for selling process
+   2. Members can become a volunteer worker for stock management process
+   3. Seller volunteer members should be able to use calculation module in their volunteer work time period.
+   4. Volunteers should be able to register using a schedular.
+11. Administrator is also a member, however admin members should be able to allow specified areas in the system.
+12. Members should be able to see the statistical information about the system.
+13. Members should be able to create and view an event.
+14. Only members who have already bought a product should be able to rate it.
+
 
 ***
 
@@ -43,3 +57,4 @@
    2. Producer page should include the address of the producer.
    3. Producer page should include the comments from the members.
 2. Producers can be individual or group.
+3. Producer registrations should be done by web site administrator.
