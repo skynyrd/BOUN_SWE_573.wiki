@@ -34,7 +34,7 @@
    1. Members can become a volunteer worker for selling process
    2. Members can become a volunteer worker for stock management process
    3. Seller volunteer members should be able to use calculation module in their volunteer work time period.
-   4. Volunteers should be able to register using a schedular.
+   4. Volunteers should be able to register using a scheduler.
 11. Administrator is also a member, however admin members should be able to allow specified areas in the system.
 12. Members should be able to see the statistical information about the system.
 13. Members should be able to create and view an event.
